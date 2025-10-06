@@ -1,0 +1,40 @@
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+env/
+ENV/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Dataset / large files (optional, do not push large CSVs or datasets)
+*.csv
+*.xlsx
+*.h5
+*.db
+*.sqlite3
+
+# IDE / Editor folders
+.vscode/
+.idea/
+
+# Streamlit cache
+.streamlit/
+
+# PyTorch / TensorFlow model files
+*.pt
+*.pth
+*.ckpt
+
